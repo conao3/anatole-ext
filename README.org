@@ -15,6 +15,7 @@
 * Table of Contents
 - [[#description][Description]]
 - [[#installation][Installation]]
+- [[#screenshots][Screenshots]]
 - [[#information][Information]]
   - [[#license][License]]
   - [[#icon-license][Icon license]]
@@ -38,6 +39,21 @@ Then update your =config.toml= to use the theme:
 #+begin_src toml
 theme = "anatole-ext"
 #+end_src
+
+* Screenshots
+The screenshots below use sample data.
+
+** Home
+[[./images/home.png]]
+
+** Article
+[[./images/article.png]]
+
+** Archive
+[[./images/archive.png]]
+
+** Search
+[[./images/search.png]]
 
 * Information
 ** License
